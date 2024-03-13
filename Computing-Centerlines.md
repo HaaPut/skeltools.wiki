@@ -14,6 +14,7 @@ Medial curve of a simple dinosaur sample image can be computed as follows.
 ```bash
 $ skeltool -priority distance -curve -input data/dinosaur.tif -smooth 0.2  -fillholes -anchor aof -outputFolder results
 ```
+
 <figure style="display:block; margin: 0 auto; text-align: center; width:600px">
 <img alt="dinosaur-aof-anchor" src="images/dino-medialcurve-aof-anchor.png"/>
 <figcaption>Sample dinosaur object in translucent blue with reddish colored medial curve inside</figcaption>
@@ -25,32 +26,37 @@ are additional preprocessing steps that you may also want to run to get 'cleaner
 For a more complex object, you may want to control the number of branches. Setting the threshold for AOF defined end point is a good way of doing this.
 The default threshold value for aof is `-30`. Below are some example of medial curves computed using `aof` achnored end point for a few threshold values
 
-Default threshold value
+AOF anchored medial curves using the default threshold value of `-30`
+
 ```bash
 $ skeltool -priority distance -curve -input data/astropiece.tif -anchor aof -threshold -30  -outputFolder results
 ```
+
 <figure style="display:block; margin: 0 auto; text-align: center; width:600px">
 <img alt="astropiece-aofanchor-T-30" src="images/astropiece-medialcurve-aof-anchor-30.png"/>
-<figcaption>Complex object in translucent blue with reddish-blue medial curve inside</figcaption>
+<figcaption>A complex object in translucent blue with reddish-blue medial curve inside</figcaption>
 </figure>
 
-A larger threshold (closer to `zero`) leads to many more branches.
+A larger threshold of `-20` (closer to `zero`) leads to many more branches.
+
 
 ```bash
 $ skeltool -priority distance -curve -input data/astropiece.tif -anchor aof -threshold -20 -outputFolder results
 ```
+
 <figure style="display:block; margin: 0 auto; text-align: center; width:600px">
 <img alt="astropiece-aofanchor-T-20" src="images/astropiece-medialcurve-aof-anchor-20.png"/>
-<figcaption>Complex object in translucent blue with reddish-blue medial curve inside</figcaption>
+<figcaption>A complex object in translucent blue with reddish-blue medial curve inside</figcaption>
 </figure>
 
 
-A smaller than default threshold can lead to a sparse skeleton shown below
+A smaller  threshold on aof value (`-35`) can lead to a sparse skeleton as shown below.
 
 ```bash
 $ skeltool -priority distance -curve -input data/astropiece.tif -anchor aof -threshold -35 -outputFolder results
 ```
+
 <figure style="display:block; margin: 0 auto; text-align: center; width:600px">
 <img alt="astropiece-aofanchor-T-35" src="images/astropiece-medialcurve-aof-anchor-35.png"/>
-<figcaption>Complex object in translucent blue with reddish-blue medial curve inside</figcaption>
+<figcaption>A complex object in translucent blue with reddish-blue medial curve inside</figcaption>
 </figure>
