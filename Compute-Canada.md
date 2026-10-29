@@ -39,3 +39,8 @@ Finally, submit the job using `sbatch` as follows
 $ sbatch skel-job.sh
 ```
 
+# Troubleshooting
+## Size error for tiff images
+  When trying to compute skeltons for large image volumes, the image writing may fail for `tif` images. The error message typically reads something as follows `ITK ERROR: TIFFImageIO(0x14aab40): Size of image exceeds the limit of libtiff`
+   A simple solution to avoid this problem is to explicitly set the `-output` filename to say `image_name.mha`. `mha` images work  seamlessly with larger volumes.
+   An alternative solution right now is to modify the `writeImage` call to `writeImageSequence` to write each image slice to a separate file
