@@ -1,0 +1,15 @@
+# Ignore vim files:
+*~
+*.swp
+*.swo
+
+# Emacs temporary and backup files
+*~
+\#*\#
+.\#*
+
+
+# Emacs auto-save and desktop files
+auto-save-list/
+/.emacs.desktop
+/.emacs.desktop.lock
