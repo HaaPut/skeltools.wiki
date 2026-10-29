@@ -1,5 +1,3 @@
-Welcome to the skeltools wiki!
-## Pages
-* [Computing Centerlines](Computing-Centerlines.md)
-* [Running on Compute Canada](Compute-Canada.md)
-* [Computing Loops in Skeletons](Loop-Counting.md)
+# Skeltools Wiki
+Welcome to the skeltools wiki! **skeltools** is a C++/ITK-based utility and pipeline for 3D skeletonization and topological analysis. 
+
